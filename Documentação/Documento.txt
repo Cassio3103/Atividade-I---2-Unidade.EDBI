@@ -1,0 +1,25 @@
+PASSOS PARA IMPLEMENTAÇÃO DA ATIVIDADE:
+
+-TOME como NOTA: Esse trabalho farei com base no aprendizado do outro.
+Ou seja, implementarei arquivos separados para organização além dos 
+testes dos algoritmos. Também adicionarei a implementação para visualização
+ensinado pelo professor em sala de aula, utilizando a função relógio do C++.
+
+1. Criei os arquivos .cpp para implementar os algoritmos de ordenação 
+neles, cada implementação ficou em um arquivo .cpp diferente com o nome
+do algoritmo a ser implementado.
+
+2. Criei os arquivos cabeçalhos para organização dos códigos.
+
+3. Criei o int main separado (Na pasta teste_cpp) para testar os algoritmos
+usando o RUN_TEST que peguei a ideia com a atividade passada.
+
+4. Além disso, implementei uma função 'mude' que fará as trocas dos elementos
+dos vetores quando estiverem no RUN. Implementei essa função em um arquivo
+cabeçalho separado chamado "utilitario.hpp".
+
+5. As funções MergeSort e QuickSort foram mais estudadas e implementadas a partir dos
+melhores algoritmos dos slides.
+
+6. Na função MergeSort usei índices, então precisei adicioanr lambda na chamada domacro 
+RUN_TEST.
